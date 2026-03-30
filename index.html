@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zaur</title>
+    <!-- Google Fonts: Montserrat is very similar to the original -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container navbar">
+            <div class="nav-wrapper">
+                <ul class="nav-links" id="nav-links">
+                    <li><a>HOME</a></li>
+                    <li><a>PORTFOLIO</a></li>
+                    <li><a>RESUME</a></li>
+                    <li><a>ABOUT</a></li>
+                    <li><a>CONTACT</a></li>
+                </ul>
+            </div>
+            <!-- Theme Toggle Icon Removed -->
+            <div class="nav-icons">
+                <div class="menu-btn" id="menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero" id="home">
+        <!-- Overlay to darken the background image a bit so text is readable -->
+        <div class="hero-content container">
+            <h4 class="hero-subtitle">Hello, I'm</h4>
+            <h1 class="hero-title">Zaur Yusifov</h1>
+            <h5 class="hero-caption">AND THIS IS MY REZUME</h5>
+        </div>
+    </div>
+
+    
+    <div class="brands section-padding">
+        <div class="container text-center">
+            <h2 class="section-heading">Trusted By <strong>Leading Brands</strong></h2>
+            <div class="brands-grid">
+                <div class="brand-item"><i class="fab fa-google"></i> Google</div>
+                <div class="brand-item"><i class="fab fa-microsoft"></i> Microsoft</div>
+                <div class="brand-item"><i class="fab fa-apple"></i> Apple</div>
+                <div class="brand-item"><i class="fab fa-amazon"></i> Amazon</div>
+                <div class="brand-item"><i class="fab fa-stripe"></i> Stripe</div>
+                <div class="brand-item"><i class="fab fa-spotify"></i> Spotify</div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="portfolio section-padding bg-alt" id="portfolio">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>PORTFOLIO</h2>
+            </div>
+            <div class="portfolio-filters">
+                <ul>
+                    <li class="active">ALL</li>
+                    <li>PACKAGING</li>
+                    <li>MOCKUP</li>
+                    <li>TYPOGRAPHY</li>
+                    <li>PHOTOGRAPHY</li>
+                </ul>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item">
+                    <div class="img-container">
+                        <img src="./image/zaur.jpeg" alt="Project 1">
+                    </div>
+                    <div class="item-details">
+                        <span class="category">PACKAGING</span>
+                        <h4>Square Box Mockup</h4>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item">
+                    <div class="img-container">
+                        <img src="./image/zaur.jpeg" alt="Project 2">
+                    </div>
+                    <div class="item-details">
+                        <span class="category">MOCKUP</span>
+                        <h4>Product Box Design</h4>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item">
+                    <div class="img-container">
+                        <img src="./image/zaur.jpeg" alt="Project 3">
+                    </div>
+                    <div class="item-details">
+                        <span class="category">TYPOGRAPHY</span>
+                        <h4>Minimalist Poster</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-50">
+                <span style="font-weight: 700; font-size: 1rem; letter-spacing: 2px; color: var(--text-main); text-transform: uppercase;">MY RESUME</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Section (Timeline) -->
+    <div class="resume section-padding" id="resume">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>RESUME</h2>
+            </div>
+            <div class="resume-row">
+                <!-- Education Column -->
+                <div class="resume-col">
+                    <h3 class="col-title">Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="date">March 2013 - Present</span>
+                            <h4 class="title">Masteral in Information Technology</h4>
+                            <span class="institution">New York University</span>
+                            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life. One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="date">March 2013 - Present</span>
+                            <h4 class="title">Masteral in Information Technology</h4>
+                            <span class="institution">New York University</span>
+                            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life. One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="resume-col">
+                    <h3 class="col-title">Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="date">March 2013 - Present</span>
+                            <h4 class="title">Lead UI/UX Designer</h4>
+                            <span class="institution">Google</span>
+                            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life. One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="date">March 2013 - Present</span>
+                            <h4 class="title">Senior Web Developer</h4>
+                            <span class="institution">Facebook</span>
+                            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life. One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="about section-padding bg-alt" id="about">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-img">
+                    <img src="./image/zaur.jpeg" alt="zaur">
+                </div>
+                <div class="about-text">
+                    <h2>About <strong>Me</strong></h2>
+                    <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    <div class="mt-30">
+                        <span style="font-weight: 700; font-size: 1rem; letter-spacing: 2px; color: var(--text-main); text-transform: uppercase;">HIRE ME</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>SERVICES</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-box">
+                    <div class="icon-wrap">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Web Design</h3>
+                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                </div>
+                <div class="service-box">
+                    <div class="icon-wrap">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                </div>
+                <div class="service-box">
+                    <div class="icon-wrap">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                </div>
+                <div class="service-box">
+                    <div class="icon-wrap">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Apps</h3>
+                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                </div>
+                <div class="service-box">
+                    <div class="icon-wrap">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                </div>
+                <div class="service-box">
+                    <div class="icon-wrap">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Creative Strategy</h3>
+                    <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="contact section-padding bg-alt" id="contact">
+        <div class="container">
+            <div class="contact-row">
+                <div class="contact-form-wrap">
+                    <h2 class="section-heading mb-40">Get <strong>In Touch</strong></h2>
+                    <form action="#" novalidate>
+                        <div class="form-row">
+                            <input type="text" class="form-input" placeholder="Your Name">
+                            <input type="text" class="form-input" placeholder="Your Email">
+                        </div>
+                        <input type="text" class="form-input mb-30" placeholder="Subject">
+                        <textarea class="form-textarea mb-30" placeholder="Message" rows="6"></textarea>
+                        <button type="button" class="btn btn-primary">SEND MESSAGE</button>
+                    </form>
+                </div>
+                <div class="contact-info-wrap">
+                    <div class="contact-info-item">
+                        <div class="icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Balaxani,Sabuncu,Baki</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-wrap"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+994 55 582 52 20</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon-wrap"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>zaur@gmail</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p style="color: var(--text-main); font-weight: 700; font-size: 1rem; letter-spacing: 2px;">BY ELCAN CƏBRAYILLI</p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
